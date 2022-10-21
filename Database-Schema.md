@@ -8,7 +8,6 @@
 | `session_token`   | string        | not null, unique, indexed |
 | `created_at`      | datetime      | not null                  |
 | `modified_at`     | datetime      | not null                  |
-
 * index on `email`, `unique: true`
 * index on `session_token`, `unique: true`
 * `has_one` `cart`
@@ -25,7 +24,6 @@
 | `price`         | float         | not null              |
 | `created_at`    | datetime      | not null              |
 | `modified_at`   | datetime      | not null              |
-
 * `has_many` `reviews`
 
 
@@ -38,4 +36,23 @@
 | `quantity`      | integer       | not null                  |
 | `created_at`    | datetime      | not null                  |
 | `modified_at`   | datetime      | not null                  |
+* `belongs_to` `user`
+* `has_many` `products`
+* index on `user_id`
+* index on `product_id`
 
+
+# `reviews`
+| **column name** | **data type** | **details**               |
+|-----------------|---------------|---------------------------|
+| `id`            | integer       | not null, primary key     |
+| `user_id`       | integer       | not null, unique, indexed |
+| `product_id`    | integer       | not null, indexed         |
+| `body`          | text          | not null                  |
+| `rating`        | integer       | not null                  |
+| `created_at`    | datetime      | not null                  |
+| `modified_at`   | datetime      | not null                  |
+* `belongs_to` `user`
+* `has_many` `products`
+* index on `user_id`
+* index on `product_id`
