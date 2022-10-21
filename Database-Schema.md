@@ -21,6 +21,8 @@
 | `name`          | string        | not null              |
 | `description`   | text          | not null              |
 | `category`      | string        | not null, indexed     |
+| `color`         | string        | not null, indexed     |
+| `size`          | integer       | not null, indexed     |
 | `price`         | float         | not null              |
 | `created_at`    | datetime      | not null              |
 | `modified_at`   | datetime      | not null              |
