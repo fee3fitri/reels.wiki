@@ -2,7 +2,7 @@ Welcome to the reels wiki!
 
 # Reels Design Documents
 Reels Live
-* [Features List](https://github.com/fee3fitri/reels/wiki/MVP-List)
+* [Features List](https://github.com/fee3fitri/reels/wiki/Features-List)
 * [Database Schema](https://github.com/fee3fitri/reels/wiki/Database-Schema)
 * Sample State
 * Frontend routes and components
