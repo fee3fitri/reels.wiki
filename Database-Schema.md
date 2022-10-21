@@ -27,32 +27,32 @@
 * `has_many` `reviews`
 
 
-# `cart`
+# `cart_items`
 | **column name** | **data type** | **details**               |
 |-----------------|---------------|---------------------------|
 | `id`            | integer       | not null, primary key     |
-| `user_id`       | integer       | not null, unique, indexed |
-| `product_id`    | integer       | not null, indexed         |
+| `user_id`       | bigint        | not null, unique, indexed |
+| `product_id`    | bigint        | not null, indexed         |
 | `quantity`      | integer       | not null                  |
 | `created_at`    | datetime      | not null                  |
 | `modified_at`   | datetime      | not null                  |
 * `belongs_to` `user`
 * `has_many` `products`
-* index on `user_id`
-* index on `product_id`
+* `foreign_key`: `user_id`
+* `foreign_key`: `product_id`
 
 
 # `reviews`
 | **column name** | **data type** | **details**               |
 |-----------------|---------------|---------------------------|
 | `id`            | integer       | not null, primary key     |
-| `user_id`       | integer       | not null, unique, indexed |
-| `product_id`    | integer       | not null, indexed         |
+| `user_id`       | bigint        | not null, unique, indexed |
+| `product_id`    | bigint        | not null, indexed         |
 | `body`          | text          | not null                  |
 | `rating`        | integer       | not null                  |
 | `created_at`    | datetime      | not null                  |
 | `modified_at`   | datetime      | not null                  |
 * `belongs_to` `user`
 * `has_many` `products`
-* index on `user_id`
-* index on `product_id`
+* `foreign_key`: `user_id`
+* `foreign_key`: `product_id`
