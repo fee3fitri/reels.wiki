@@ -20,6 +20,7 @@
 | `id`            | integer       | not null, primary key |
 | `name`          | string        | not null              |
 | `description`   | text          | not null              |
+| `image_url`     | string        | not null, indexed     |
 | `category`      | string        | not null, indexed     |
 | `color`         | string        | not null, indexed     |
 | `size`          | integer       | not null, indexed     |
