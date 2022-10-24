@@ -1,0 +1,19 @@
+## Frontend Routes
++ `/`
+  + `Homepage`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/account`
+  + `Account`
++ `/collections`
+  + `ProductIndex`
+    + `ProductIndex`
++ `/collections/:id`
+  + `ProductShow`
+    + `ReviewIndex`
+    + `ReviewForm`
++ `/cart`
+  + `CartIndex`
+    + `CartIndexItem`
