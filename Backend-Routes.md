@@ -2,7 +2,7 @@
 
 ## HTML
 
-+ `GET /` - `StaticPagesController#root`
++ `GET /` - ` StaticPagesController#FrontendIndex`
 
 ## API Endpoints
 
@@ -14,17 +14,13 @@
 + `POST /api/session` - Log in
 + `DELETE /api/session` - Log out
 
-### `collections`
-+ `GET /api/collections/womens` - Returns products from women's collections
-+ `GET /api/collections/mens` - Returns products from men's collections
-
 ### `products`
 + `GET /api/products/:id` - Returns product with corresponsind id
-+ `GET /api/products/:searchTerm` - Returns product search results
++ `GET /api/products` - Returns product search results
 
 ### `reviews`
 + `GET /api/reviews` - Returns reviews under specified product
-+ `POST /api/reviews/:id` - Create a product review under specified product
++ `POST /api/reviews` - Create a product review under specified product
 + `UPDATE /api/reviews/:id` - Edit a product review
 + `DELETE /api/reviews/:id` - Remove a product review
 
