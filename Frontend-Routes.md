@@ -13,6 +13,4 @@
   + `ProductIndex`
     + `ReviewIndex`
     + `ReviewForm`
-+ `/cart/:cartId`
-    + `CartIndexItem`
   
