@@ -7,12 +7,12 @@
   + `SessionForm`
 + `/account`
   + `Account`
-+ `/collections/:id`
++ `/collections/:collectionId`
   + `ProductShow`
-+ `/products/:id`
++ `/products/:productId`
   + `ProductIndex`
     + `ReviewIndex`
     + `ReviewForm`
-    + `CartIndex`
-      + `CartIndexItem`
++ `/cart/:cartId`
+    + `CartIndexItem`
   
