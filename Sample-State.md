@@ -79,7 +79,7 @@
         title: "looking smart",
         body: "Perfect fit especially when you had orthotics & more importantly look very smart at the same time!",
         quality: "excellent",
-        fit: "runs large"
+        fit: "runs large",
         stars: 5,
         productId: 1,
         reviewerId: 2,
@@ -91,7 +91,7 @@
     modal: true/false
   },
   errors: {
-    signUp: ["Invalid email or password"]
+    signUp: ["Invalid email or password"],
     login: ["Incorrect email/password combination"],
     reviews: ["Review body cannot be blank"],
   },
