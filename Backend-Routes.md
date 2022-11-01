@@ -15,7 +15,7 @@
 + `DELETE /api/session` - Log out
 
 ### `products`
-+ `GET /api/products/:id` - Returns product with corresponsind id
++ `GET /api/products/:id` - Returns product with corresponded id
 + `GET /api/products` - Returns product search results
 
 ### `reviews`
