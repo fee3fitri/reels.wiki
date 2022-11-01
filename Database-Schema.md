@@ -16,17 +16,17 @@
 
 # `products`
 | **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | integer       | not null, primary key |
-| `name`          | string        | not null              |
-| `description`   | text          | not null              |
-| `image_url`     | string        | not null, indexed     |
-| `category`      | string        | not null, indexed     |
-| `color`         | string        | not null, indexed     |
-| `size`          | integer       | not null, indexed     |
-| `price`         | float         | not null              |
-| `created_at`    | datetime      | not null              |
-| `modified_at`   | datetime      | not null              |
+|------------------|---------------|-----------------------|
+| `id`             | integer       | not null, primary key |
+| `name`           | string        | not null              |
+| `product_preview`| string        | not null, indexed     |
+| `description`    | text          | not null              |
+| `category`       | string        | not null, indexed     |
+| `color`          | string        | not null, indexed     |
+| `size`           | integer       | not null, indexed     |
+| `price`          | float         | not null              |
+| `created_at`     | datetime      | not null              |
+| `modified_at`    | datetime      | not null              |
 * `has_many` `reviews`
 
 
